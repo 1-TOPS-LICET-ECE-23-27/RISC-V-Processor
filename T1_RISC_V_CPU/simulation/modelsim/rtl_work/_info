@@ -1,0 +1,395 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/simulation/modelsim
+vadder
+Z1 !s110 1763361669
+!i10b 1
+!s100 jXE67fZjiCj2W4l?`i:H?0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IRN3LCGceBl6cdY51:@Q`d1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1758385583
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/adder.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/adder.v
+!i122 13
+L0 4 8
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1763361669.000000
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/adder.v|
+!i113 1
+Z7 o-vlog01compat -work work
+Z8 !s92 -vlog01compat -work work {+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components}
+Z9 tCvgOpt 0
+valu
+R1
+!i10b 1
+!s100 g20L9:U0SV[FIPQRdfNfG2
+R2
+IiFCI>Gj=hXF`eSC=^Y1`=3
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu.v
+!i122 12
+L0 4 24
+R5
+r1
+!s85 0
+31
+R6
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu.v|
+!i113 1
+R7
+R8
+R9
+valu_decoder
+Z10 !s110 1763361668
+!i10b 1
+!s100 onj5JeIA2`6W>Hm540:3H2
+R2
+Ic0a_kknMn7SKUL[3^X^mK3
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu_decoder.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu_decoder.v
+!i122 11
+L0 4 28
+R5
+r1
+!s85 0
+31
+Z11 !s108 1763361668.000000
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/alu_decoder.v|
+!i113 1
+R7
+R8
+R9
+vcontroller
+R10
+!i10b 1
+!s100 FDfn@`9`4hdBEQ`XL1T3[0
+R2
+I:cBWDCP3aD<UjYQ:TD;Oo3
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/controller.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/controller.v
+!i122 10
+L0 4 25
+R5
+r1
+!s85 0
+31
+R11
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/controller.v|
+!i113 1
+R7
+R8
+R9
+vdata_mem
+Z12 !s110 1763361666
+!i10b 1
+!s100 cSgAMTM]e`<Hged1CI=SB3
+R2
+IWY`[T7n<m8In6HLTZ6zU<2
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/data_mem.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/data_mem.v
+!i122 2
+L0 4 19
+R5
+r1
+!s85 0
+31
+Z13 !s108 1763361666.000000
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/data_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/data_mem.v|
+!i113 1
+R7
+Z14 !s92 -vlog01compat -work work {+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code}
+R9
+vdatapath
+R10
+!i10b 1
+!s100 kh>n;==h9kg<MR2P:A]bG1
+R2
+I4in]5Gn1jR9m9BBQcNeUO3
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/datapath.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/datapath.v
+!i122 9
+L0 3 37
+R5
+r1
+!s85 0
+31
+R11
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/datapath.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/datapath.v|
+!i113 1
+R7
+R8
+R9
+vimm_extend
+R10
+!i10b 1
+!s100 KCY0HN8a_SDDT@o^3341e2
+R2
+IX;j2CE9N1>=bk`aFV[V8`2
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/imm_extend.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/imm_extend.v
+!i122 8
+L0 3 21
+R5
+r1
+!s85 0
+31
+R11
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/imm_extend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/imm_extend.v|
+!i113 1
+R7
+R8
+R9
+vinstr_mem
+R1
+!i10b 1
+!s100 Onj@CKiIT0o^>@dFh]W3U2
+R2
+INBY<6GSHIfP;bOU@;8TcV1
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/instr_mem.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/instr_mem.v
+!i122 14
+L0 4 18
+R5
+r1
+!s85 0
+31
+R6
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/instr_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/instr_mem.v|
+!i113 1
+R7
+R14
+R9
+vmain_decoder
+Z15 !s110 1763361667
+!i10b 1
+!s100 3IIdVM`A<_nNKXS0DE;X61
+R2
+IB@NWkeSEH>I<eIjSO_aOa1
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/main_decoder.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/main_decoder.v
+!i122 7
+L0 4 27
+R5
+r1
+!s85 0
+31
+Z16 !s108 1763361667.000000
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/main_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/main_decoder.v|
+!i113 1
+R7
+R8
+R9
+vmux2
+R15
+!i10b 1
+!s100 O<Ld`3jD6QL?6PIEe_QAk1
+R2
+IGTmADDL0MA1kC2mH<S[4H0
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux2.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux2.v
+!i122 6
+Z17 L0 4 9
+R5
+r1
+!s85 0
+31
+R16
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux2.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux2.v|
+!i113 1
+R7
+R8
+R9
+vmux3
+R15
+!i10b 1
+!s100 fShz_RzH66YN6G@4dH?@Y3
+R2
+IN`K53F_WBO84IE9PXKMzQ1
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux3.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux3.v
+!i122 5
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux3.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/mux3.v|
+!i113 1
+R7
+R8
+R9
+vreg_file
+R15
+!i10b 1
+!s100 z2]InGk0[gjzdlc7_WWYI1
+R2
+IZZa@3d5ZV<P8C>]7znU6@3
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reg_file.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reg_file.v
+!i122 4
+L0 8 27
+R5
+r1
+!s85 0
+31
+R16
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reg_file.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reg_file.v|
+!i113 1
+R7
+R8
+R9
+vreset_ff
+R15
+!i10b 1
+!s100 c1I5T0L8]]ZK0dn2hg0_F0
+R2
+I_?aE<?nQgk:2kMKTojMF<2
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reset_ff.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reset_ff.v
+!i122 3
+L0 4 12
+R5
+r1
+!s85 0
+31
+R13
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reset_ff.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/components/reset_ff.v|
+!i113 1
+R7
+R8
+R9
+vriscv_cpu
+R12
+!i10b 1
+!s100 XeMON9J6jeOM>l]=4kgh<3
+R2
+ILi76?Ig8[@0eaFTXbE4RT3
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/riscv_cpu.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/riscv_cpu.v
+!i122 1
+L0 4 23
+R5
+r1
+!s85 0
+31
+R13
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/riscv_cpu.v|
+!i113 1
+R7
+R14
+R9
+vt1c_riscv_cpu
+R12
+!i10b 1
+!s100 EZ=K[kCXI3CEomJgb1aJ>2
+R2
+I8N7?P_VM2XghZci_FhK2B2
+R3
+R0
+w1758387785
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/t1c_riscv_cpu.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/t1c_riscv_cpu.v
+!i122 0
+L0 2 59
+R5
+r1
+!s85 0
+31
+R13
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/t1c_riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/code/t1c_riscv_cpu.v|
+!i113 1
+R7
+R14
+R9
+vtb
+R1
+!i10b 1
+!s100 fEdXHY:]=J2^cCTEbeYO:0
+R2
+IcQOl>HWkERibXc1WZZmSP0
+R3
+R0
+R4
+8E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/.test/tb.v
+FE:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/.test/tb.v
+!i122 15
+L0 3 532
+R5
+r1
+!s85 0
+31
+R6
+!s107 E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/.test|E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/.test/tb.v|
+!i113 1
+R7
+!s92 -vlog01compat -work work {+incdir+E:/Eyantra 3k/eyantra task 1/1c/t1c_riscv_cpu/t1c_riscv_cpu/.test}
+R9
